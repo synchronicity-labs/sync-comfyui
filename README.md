@@ -2,7 +2,7 @@
 > **This node is retired and no longer maintained. Do not install it.**
 >
 > Use the first-party **Lip Sync Video (sync. labs)** node instead:
-> - Download the latest version: https://sync.so/download/comfyui
+> - Download the latest version: https://sync.so/download/comfyui-plugin
 > - Install, sign-in and migration guide: https://sync.so/docs/plugins-and-extensions/comfy-ui
 >
 > **Why it was retired:**
