@@ -1,3 +1,22 @@
+> [!WARNING]
+> **This node is retired and no longer maintained. Do not install it.**
+>
+> Use the first-party **Lip Sync Video (sync. labs)** node instead:
+> - Download the latest version: https://sync.so/download/comfyui-plugin
+> - Install, sign-in and migration guide: https://sync.so/docs/plugins-and-extensions/comfy-ui
+>
+> **Why it was retired:**
+> - It evaluated workflow input as code (`eval`), so a crafted workflow could run arbitrary code on your machine. The Comfy Registry banned versions 1.0.8 and 1.0.9 as vulnerable for this reason.
+> - It asked you to paste a sync. labs API key into the graph, which ends up in saved and shared workflow files.
+>
+> The new node signs in through your browser, never stores a key in the workflow, lets you choose which sync. labs organization is billed, and runs `sync-3`.
+>
+> **To migrate:** quit ComfyUI, delete `custom_nodes/sync-comfyui` (or `custom_nodes/comfyui-sync-lipsync-node`), install the new node from the link above, and open its bundled `workflows/sync-3.json`. Graphs built with this old node don't carry over; rebuild them with the new node.
+>
+> The original instructions are kept below for reference only.
+
+---
+
 # ComfyUI Sync Lipsync Node
 
 This custom node allows you to perform audio-video lip synchronization inside ComfyUI using a simple interface.
